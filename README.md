@@ -59,7 +59,7 @@ The patient directory was investigated during the initial access assessment, whi
 
 **Evidence:**
 
-![Robots Reconnaissance](screenshots/recon_1.webp)
+![Robots Reconnaissance](screenshots/recon_1.png)
 
 ### 2. Patient Portal Discovery
 
