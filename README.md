@@ -75,7 +75,7 @@ The application returned different error messages for invalid usernames and inco
 
 **Evidence:**
 
-![Patient Login Page](screenshots/curl_1.webp)
+![Patient Login Page](screenshots/curl_1.png)
 
 ### 3. SQL Injection Assessment
 
@@ -105,7 +105,7 @@ The following files were identified:
 
 **Evidence:**
 
-![Patient Portal Reports](screenshots/portal.webp)
+![Patient Portal Reports](screenshots/portal.png)
 
 ---
 
@@ -127,7 +127,7 @@ Two PDF passwords were successfully recovered during the initial dictionary-base
 
 **Evidence – Report 1:**
 
-![Password Recovery 1](screenshots/m1_achieved.webp)
+![Password Recovery 1](screenshots/m1_achieved.png)
 
 **Evidence – Report 2:**
 
@@ -157,7 +157,7 @@ The decrypted file was saved as:
 
 **Evidence:**
 
-![QPDF Decryption](screenshots/decryp_report.webp)
+![QPDF Decryption](screenshots/decryp_report.png)
 
 ---
 
@@ -189,7 +189,7 @@ This provided an important clue for further reconnaissance.
 
 **Evidence:**
 
-![ExifTool Metadata](screenshots/exif_tool.webp)
+![ExifTool Metadata](screenshots/exif_tool.png)
 
 ### 2. Discovery of the Old Directory
 
@@ -207,7 +207,7 @@ https://medirozahospital.com/old/
 
 **Evidence:**
 
-![Old Directory Discovery](screenshots/old.webp)
+![Old Directory Discovery](screenshots/old.png)
 
 ### 3. Downloading the SQL Backup
 
@@ -223,7 +223,7 @@ The downloaded SQL file contained database table structures and INSERT statement
 
 **Evidence:**
 
-![Database Backup](screenshots/backup.webp)
+![Database Backup](screenshots/backup.png)
 
 ### 4. Staff Database Analysis
 
